@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+*.log
+.env.*
+!.env.example
+Viva-Notes.md
+/Start-HRMS.cmd
+/start-hrms.mjs
+/HRMS_MERN_Stack_Assignment.pdf
